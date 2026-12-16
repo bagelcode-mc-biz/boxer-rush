@@ -1,0 +1,1406 @@
+{
+  "source": "Boxer-Equipment-Catalog.html",
+  "libraryFileId": "libfile_fde3_f-daaec34b80148191a1f48f2c3a99c793_fa8e4ed9d1f88191bf26cfe5295ae7ea",
+  "items": [
+    {
+      "id": 0,
+      "name": "연습생의 너클",
+      "sourceGrade": "노멀",
+      "slot": "너클",
+      "file": "000.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f5ae695e2e3f354f79953167ba1d60c58d0121117acc87232320dcceba8d8c17"
+    },
+    {
+      "id": 1,
+      "name": "체육관의 너클",
+      "sourceGrade": "노멀",
+      "slot": "너클",
+      "file": "001.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "4bb655cb0b5dd789b6494e9fab9c683261fe48399c7f5425cab5ec54d940832b"
+    },
+    {
+      "id": 2,
+      "name": "가죽 너클",
+      "sourceGrade": "노멀",
+      "slot": "너클",
+      "file": "002.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "558ac27392c4824b6359e92f7afa87b8ce6dc2f084fdfca767b46f6b6369945f"
+    },
+    {
+      "id": 3,
+      "name": "스파링 너클",
+      "sourceGrade": "노멀",
+      "slot": "너클",
+      "file": "003.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "0870ef29f206bf886b91dbbe7e5eefbce65d94edc8ca73fee824bdb0d638f951"
+    },
+    {
+      "id": 4,
+      "name": "동메달 너클",
+      "sourceGrade": "노멀",
+      "slot": "너클",
+      "file": "004.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "6dde18e86252f285c4ecf21e53c551588c5671eb734e54f996008d6bec9f5e62"
+    },
+    {
+      "id": 5,
+      "name": "도전자의 너클",
+      "sourceGrade": "매직",
+      "slot": "너클",
+      "file": "005.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "1b1fa65a48e879aa7364135cf8ec9d072fe3f350b0814b7e5b5ae428fdb27f31"
+    },
+    {
+      "id": 6,
+      "name": "질풍 너클",
+      "sourceGrade": "매직",
+      "slot": "너클",
+      "file": "006.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e8f141f299c47e1a3944dfd51299a333d8797989bb549480606a0383025f749e"
+    },
+    {
+      "id": 7,
+      "name": "철벽 너클",
+      "sourceGrade": "매직",
+      "slot": "너클",
+      "file": "007.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "fdd16e0ad20adfb4c852d232444ab76f8142aeaa0ee021207b2a374501275373"
+    },
+    {
+      "id": 8,
+      "name": "서리 너클",
+      "sourceGrade": "매직",
+      "slot": "너클",
+      "file": "008.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "0bff5ffd0ce5b4cfd81539f6aa8af0c5103893c23bad7fce8f264e0b22dc8a6f"
+    },
+    {
+      "id": 9,
+      "name": "뇌전 너클",
+      "sourceGrade": "희귀",
+      "slot": "너클",
+      "file": "009.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "fee0cf03bdffb7ffed1181115fb1d3dae15825067034130b90dc9b2bdceb590c"
+    },
+    {
+      "id": 10,
+      "name": "맹호 너클",
+      "sourceGrade": "희귀",
+      "slot": "너클",
+      "file": "010.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b0c8eea9fed6f3f5ec13e6053b76a1100568f70b101ca621caf9e63fc4a52780"
+    },
+    {
+      "id": 11,
+      "name": "혜성 너클",
+      "sourceGrade": "희귀",
+      "slot": "너클",
+      "file": "011.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "2f99d9d887d972849e208f3ed2d10d721bd6a2f5d952fdfbf84e7d16cda52160"
+    },
+    {
+      "id": 12,
+      "name": "월광 너클",
+      "sourceGrade": "희귀",
+      "slot": "너클",
+      "file": "012.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f58f65fabfe3bafdad35e63cc38a181fcfe9951898f6c6c51ea5742cd5510bac"
+    },
+    {
+      "id": 13,
+      "name": "폭풍 너클",
+      "sourceGrade": "에픽",
+      "slot": "너클",
+      "file": "013.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b562a662c7a5303741eeba8e8e728813383bca5b4136e4c48072225253e7ec9f"
+    },
+    {
+      "id": 14,
+      "name": "불사조 너클",
+      "sourceGrade": "에픽",
+      "slot": "너클",
+      "file": "014.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "66f2772a667aef31a215ea99a69c30e20f6b436bfdc8dc0144c6beb83ff8d46b"
+    },
+    {
+      "id": 15,
+      "name": "태양 너클",
+      "sourceGrade": "에픽",
+      "slot": "너클",
+      "file": "015.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "5d9f99839644c957837a1eef0629c1325a0b5dfce55134891ea343ecc64c7edc"
+    },
+    {
+      "id": 16,
+      "name": "챔피언의 너클",
+      "sourceGrade": "전설",
+      "slot": "너클",
+      "file": "016.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "4dc02c1046d46ec2e6caf3d71c739cbbb95fa8fea56af55e0900b479185ce74e"
+    },
+    {
+      "id": 17,
+      "name": "패왕의 너클",
+      "sourceGrade": "전설",
+      "slot": "너클",
+      "file": "017.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e1e75030bdf1e04a3be6fb60e36a6435aafec810d00f3808582a02c003cd5f82"
+    },
+    {
+      "id": 18,
+      "name": "천상의 너클",
+      "sourceGrade": "신화",
+      "slot": "너클",
+      "file": "018.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "63d2863144aa6b4500f23a41c193b67bed53d43b0a1cb88e18ba19fb7ee36a58"
+    },
+    {
+      "id": 19,
+      "name": "무패의 너클",
+      "sourceGrade": "신화",
+      "slot": "너클",
+      "file": "019.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "46f34361dd4a0b3518f9ab62088fc2bcf6444514407b0245a2c7e1accd63f784"
+    },
+    {
+      "id": 20,
+      "name": "연습생의 헤드기어",
+      "sourceGrade": "노멀",
+      "slot": "헤드기어",
+      "file": "020.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3a1e1a4542363e52d5326727f09638cbaff97d8c5589f7b7443ea0876b88b171"
+    },
+    {
+      "id": 21,
+      "name": "체육관의 헤드기어",
+      "sourceGrade": "노멀",
+      "slot": "헤드기어",
+      "file": "021.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e15bd87b932b2e89789c7c2d290a85f5f6df6f39bfd3936f790b08e9eccb558e"
+    },
+    {
+      "id": 22,
+      "name": "가죽 헤드기어",
+      "sourceGrade": "노멀",
+      "slot": "헤드기어",
+      "file": "022.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "229ef533597a8d6ced507f818826946be7ae98132e8f195bd2a661425a38efe0"
+    },
+    {
+      "id": 23,
+      "name": "스파링 헤드기어",
+      "sourceGrade": "노멀",
+      "slot": "헤드기어",
+      "file": "023.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9ebb95c2a51cc80d2e0ec102088d64103316abd9ed08e94bc7bb342719b78eff"
+    },
+    {
+      "id": 24,
+      "name": "동메달 헤드기어",
+      "sourceGrade": "노멀",
+      "slot": "헤드기어",
+      "file": "024.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3bedbf173809845d05b9f832a5b215f9877a0f2b87671ce7f517a29621504d40"
+    },
+    {
+      "id": 25,
+      "name": "도전자의 헤드기어",
+      "sourceGrade": "매직",
+      "slot": "헤드기어",
+      "file": "025.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "90bba24de215ed6d14228d9b740926e8140cb9aaf065402d2c7eb579fb958832"
+    },
+    {
+      "id": 26,
+      "name": "질풍 헤드기어",
+      "sourceGrade": "매직",
+      "slot": "헤드기어",
+      "file": "026.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b1020d9d861e50425c6e61b566d7ff42791ba20d28c6dd8c781ceb91dbfba5b5"
+    },
+    {
+      "id": 27,
+      "name": "철벽 헤드기어",
+      "sourceGrade": "매직",
+      "slot": "헤드기어",
+      "file": "027.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ba02e2c871200bc965fb36a4a68288000a73a553139accd4e9a551a588a105c3"
+    },
+    {
+      "id": 28,
+      "name": "서리 헤드기어",
+      "sourceGrade": "매직",
+      "slot": "헤드기어",
+      "file": "028.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "14b5f4993c79e389f2f28fedb0cb67614d94fad415558482c3fb2e960b4dd2f9"
+    },
+    {
+      "id": 29,
+      "name": "뇌전 헤드기어",
+      "sourceGrade": "희귀",
+      "slot": "헤드기어",
+      "file": "029.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "7cb095688925c011a485bb02e5e615b8fbf13b64a630cd8ce78b96b04405fb77"
+    },
+    {
+      "id": 30,
+      "name": "맹호 헤드기어",
+      "sourceGrade": "희귀",
+      "slot": "헤드기어",
+      "file": "030.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "44f3f59279aa51e2d8d7619fe59986437b1517c7129863957dcc3e53840241f3"
+    },
+    {
+      "id": 31,
+      "name": "혜성 헤드기어",
+      "sourceGrade": "희귀",
+      "slot": "헤드기어",
+      "file": "031.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "64831262503458e77e619f63d5b0ecab1c8f9377c9ba27c99f696259e7563831"
+    },
+    {
+      "id": 32,
+      "name": "월광 헤드기어",
+      "sourceGrade": "희귀",
+      "slot": "헤드기어",
+      "file": "032.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "5c9e0b7282def0dffbbba63427d9a815b0fbd19172dea3da13ae986e9bd0423f"
+    },
+    {
+      "id": 33,
+      "name": "폭풍 헤드기어",
+      "sourceGrade": "에픽",
+      "slot": "헤드기어",
+      "file": "033.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "7476e61f030e87de9c84e0935aa7b826aa93287d427a139acde61410a4ceeba7"
+    },
+    {
+      "id": 34,
+      "name": "불사조 헤드기어",
+      "sourceGrade": "에픽",
+      "slot": "헤드기어",
+      "file": "034.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "2ff5a805d2fd3f2bb68d9bd7657bbe280ae4f887d921ee086c553d565dbfc14a"
+    },
+    {
+      "id": 35,
+      "name": "태양 헤드기어",
+      "sourceGrade": "에픽",
+      "slot": "헤드기어",
+      "file": "035.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "29eb7952765c8e31f47fd1cbdf4dba223f4b8c3933634ad6843a5a9123d6e31e"
+    },
+    {
+      "id": 36,
+      "name": "챔피언의 헤드기어",
+      "sourceGrade": "전설",
+      "slot": "헤드기어",
+      "file": "036.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "da89160a9073a2f4f1dffc3ea48b8d9adb6b58677c939afad83d7e3ee6a9306e"
+    },
+    {
+      "id": 37,
+      "name": "패왕의 헤드기어",
+      "sourceGrade": "전설",
+      "slot": "헤드기어",
+      "file": "037.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f4139a6ff6cef28bf62e9fea48102482788b840ba6c2cfbe3e616019b3b1eb20"
+    },
+    {
+      "id": 38,
+      "name": "천상의 헤드기어",
+      "sourceGrade": "신화",
+      "slot": "헤드기어",
+      "file": "038.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "503c770b749e029d5fc90f00806b20f065d37aa7f492a8897e9ee092504c7688"
+    },
+    {
+      "id": 39,
+      "name": "무패의 헤드기어",
+      "sourceGrade": "신화",
+      "slot": "헤드기어",
+      "file": "039.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9da5fdad1e0370fdebd2281e8d07602684f854c75e9eed896769ebbed2195a74"
+    },
+    {
+      "id": 40,
+      "name": "연습생의 링 로브",
+      "sourceGrade": "노멀",
+      "slot": "링 로브",
+      "file": "040.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "027a1723bee4de0bf0ff9573ad17f698cae8c54a06e715bfe7ba87a22af04e25"
+    },
+    {
+      "id": 41,
+      "name": "체육관의 링 로브",
+      "sourceGrade": "노멀",
+      "slot": "링 로브",
+      "file": "041.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b0719c77a7c0080177327570b39e1bef1235934c62eb5961a57a52e196b4386f"
+    },
+    {
+      "id": 42,
+      "name": "가죽 링 로브",
+      "sourceGrade": "노멀",
+      "slot": "링 로브",
+      "file": "042.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "db3484518061e847d9493617760b3caa28f37e5a52e312735ccf28d453ec552b"
+    },
+    {
+      "id": 43,
+      "name": "스파링 링 로브",
+      "sourceGrade": "노멀",
+      "slot": "링 로브",
+      "file": "043.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "07ac959bdc5176ca0159a48a5e832ce980d5e5328bb12c070204c649d9b19d44"
+    },
+    {
+      "id": 44,
+      "name": "동메달 링 로브",
+      "sourceGrade": "노멀",
+      "slot": "링 로브",
+      "file": "044.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "8769f32fc8c03fc00295cbea38311459c2a3a55048198a1384a0e6e160b2c34d"
+    },
+    {
+      "id": 45,
+      "name": "도전자의 링 로브",
+      "sourceGrade": "매직",
+      "slot": "링 로브",
+      "file": "045.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "dc392e7a2c02ac34470c67e2778491cc83ff4ba875398c326254ba6b35683b1b"
+    },
+    {
+      "id": 46,
+      "name": "질풍 링 로브",
+      "sourceGrade": "매직",
+      "slot": "링 로브",
+      "file": "046.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "a6e58b4b38af5546d87234c188aab24decb7c42001f44b5a446c2b0521be7451"
+    },
+    {
+      "id": 47,
+      "name": "철벽 링 로브",
+      "sourceGrade": "매직",
+      "slot": "링 로브",
+      "file": "047.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "c0aaa6d7cc8d05467861b052ee048e14943aef21e594837e6cdec3f2dbf0330c"
+    },
+    {
+      "id": 48,
+      "name": "서리 링 로브",
+      "sourceGrade": "매직",
+      "slot": "링 로브",
+      "file": "048.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "66969d60f4c39308c8d5bf73129756edfeba7b1da31d0fa8cc362cccb1a3ba3b"
+    },
+    {
+      "id": 49,
+      "name": "뇌전 링 로브",
+      "sourceGrade": "희귀",
+      "slot": "링 로브",
+      "file": "049.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "c6f92e91a600386fb3d92560585a81e3be979a6845f5047dc691dc6000c35dee"
+    },
+    {
+      "id": 50,
+      "name": "맹호 링 로브",
+      "sourceGrade": "희귀",
+      "slot": "링 로브",
+      "file": "050.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e4e9f44d8bf71f7995526d3c9f6c510ef6d99edc85a1c5b31a00bf4730265a82"
+    },
+    {
+      "id": 51,
+      "name": "혜성 링 로브",
+      "sourceGrade": "희귀",
+      "slot": "링 로브",
+      "file": "051.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "a2f06fd9315e2b38a3e9c84bac9337d34a0f894a144b065c120730381a094346"
+    },
+    {
+      "id": 52,
+      "name": "월광 링 로브",
+      "sourceGrade": "희귀",
+      "slot": "링 로브",
+      "file": "052.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "767943878fd9a26cc307963c758e44d1dd3251a3f1c4c87c5a36383c05512d5c"
+    },
+    {
+      "id": 53,
+      "name": "폭풍 링 로브",
+      "sourceGrade": "에픽",
+      "slot": "링 로브",
+      "file": "053.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "cb86cd243bcf62c8588141282b0ad9d328e54ad23de9cf5855f9473add5c803d"
+    },
+    {
+      "id": 54,
+      "name": "불사조 링 로브",
+      "sourceGrade": "에픽",
+      "slot": "링 로브",
+      "file": "054.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d0995b5139c2bab87a1f3b9eae0ac296aaf28c508b88e8f5b3464a782d2f16e2"
+    },
+    {
+      "id": 55,
+      "name": "태양 링 로브",
+      "sourceGrade": "에픽",
+      "slot": "링 로브",
+      "file": "055.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d1db9dd6e3209b4d8f78db2f047c0767f20759a87c3caab4008c7ae2cbcb9f72"
+    },
+    {
+      "id": 56,
+      "name": "챔피언의 링 로브",
+      "sourceGrade": "전설",
+      "slot": "링 로브",
+      "file": "056.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "59258b868f299152da45a70f3761823296ca15408b95b56bc31690419a89381e"
+    },
+    {
+      "id": 57,
+      "name": "패왕의 링 로브",
+      "sourceGrade": "전설",
+      "slot": "링 로브",
+      "file": "057.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "6aae8e265368941531a63ff362202e03412f0a5c5fe7ef61a35031f99ad6d241"
+    },
+    {
+      "id": 58,
+      "name": "천상의 링 로브",
+      "sourceGrade": "신화",
+      "slot": "링 로브",
+      "file": "058.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "bcaba3f143079d7ad6af8f6512458cfad72bf780abbd4c5f9ac09d236a8910bb"
+    },
+    {
+      "id": 59,
+      "name": "무패의 링 로브",
+      "sourceGrade": "신화",
+      "slot": "링 로브",
+      "file": "059.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "223a5ae6229ee6aba987a0a3790d1ee7b082153b8a96f1a338e61864969e2c98"
+    },
+    {
+      "id": 60,
+      "name": "연습생의 트렁크",
+      "sourceGrade": "노멀",
+      "slot": "트렁크",
+      "file": "060.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "8b139b61417a5ca5f1750111e8d5915f52a57360e9fea3998fc85116346cde7c"
+    },
+    {
+      "id": 61,
+      "name": "체육관의 트렁크",
+      "sourceGrade": "노멀",
+      "slot": "트렁크",
+      "file": "061.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "8ee438ab0a3fd49418f63f62463b9251435e6bec6c6bd87fa3b2476d77fb1354"
+    },
+    {
+      "id": 62,
+      "name": "가죽 트렁크",
+      "sourceGrade": "노멀",
+      "slot": "트렁크",
+      "file": "062.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "042d71cfba7167301bf08ec21433e691718374e215877a094d01c0bc09a76614"
+    },
+    {
+      "id": 63,
+      "name": "스파링 트렁크",
+      "sourceGrade": "노멀",
+      "slot": "트렁크",
+      "file": "063.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ea621ce79f35f8baadeaf2cd27e53e75ce7d0c3e6bc2cfca90ada3b68c37d181"
+    },
+    {
+      "id": 64,
+      "name": "동메달 트렁크",
+      "sourceGrade": "노멀",
+      "slot": "트렁크",
+      "file": "064.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "86899f920cbaf9f244e18a290182217297282c5962dc0b50c1d4c253d5f7ea3a"
+    },
+    {
+      "id": 65,
+      "name": "도전자의 트렁크",
+      "sourceGrade": "매직",
+      "slot": "트렁크",
+      "file": "065.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9a7e5ff959c38bad8b888a6a586ddf6fd998392e7d1ee9a8fd0fa98290fdd33d"
+    },
+    {
+      "id": 66,
+      "name": "질풍 트렁크",
+      "sourceGrade": "매직",
+      "slot": "트렁크",
+      "file": "066.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "4bcecf8b7dcd915347b5a83b5c809a96510eba86fd1c3f68b1d6f30d3fcb7ccd"
+    },
+    {
+      "id": 67,
+      "name": "철벽 트렁크",
+      "sourceGrade": "매직",
+      "slot": "트렁크",
+      "file": "067.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "6a6d3d52f3f1b8226ce3014a4d3ed64f91fb954adc9033a21a953119eb58b232"
+    },
+    {
+      "id": 68,
+      "name": "서리 트렁크",
+      "sourceGrade": "매직",
+      "slot": "트렁크",
+      "file": "068.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "cba5cad9cd220cff55614a01715e6e48fa19a4c278a80096a14c4e18a071d594"
+    },
+    {
+      "id": 69,
+      "name": "뇌전 트렁크",
+      "sourceGrade": "희귀",
+      "slot": "트렁크",
+      "file": "069.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "7a0047c9edcd33390ed19fc0e1703a9630a935bad1785f8325cf8a6fe0a3101a"
+    },
+    {
+      "id": 70,
+      "name": "맹호 트렁크",
+      "sourceGrade": "희귀",
+      "slot": "트렁크",
+      "file": "070.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "c5e2098bd17efeb1583ac9ea0ad0b3d8cb5176980f64c880cd2d4594ce663672"
+    },
+    {
+      "id": 71,
+      "name": "혜성 트렁크",
+      "sourceGrade": "희귀",
+      "slot": "트렁크",
+      "file": "071.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "93803f2ae437623b279b77fd51b17dde1dc1033e4188d40c212981079389a67a"
+    },
+    {
+      "id": 72,
+      "name": "월광 트렁크",
+      "sourceGrade": "희귀",
+      "slot": "트렁크",
+      "file": "072.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f43a254bbd07ca3590879d4b72ba8ebce1496bddf70440c6a4554fd5e344ce98"
+    },
+    {
+      "id": 73,
+      "name": "폭풍 트렁크",
+      "sourceGrade": "에픽",
+      "slot": "트렁크",
+      "file": "073.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ab21841d9c7b5822577c53489cd6506034401a96881f002a8c8fcbe91c05c8c6"
+    },
+    {
+      "id": 74,
+      "name": "불사조 트렁크",
+      "sourceGrade": "에픽",
+      "slot": "트렁크",
+      "file": "074.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "77d70e69e5e13304d0ccf989104d8bc9a817f25331ca7de92c7bbc66e0c2e41e"
+    },
+    {
+      "id": 75,
+      "name": "태양 트렁크",
+      "sourceGrade": "에픽",
+      "slot": "트렁크",
+      "file": "075.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "5caf5b87f81cc8e4c8f9c93a7a83879132f108fd58bb19f7fb47e6659ea8444e"
+    },
+    {
+      "id": 76,
+      "name": "챔피언의 트렁크",
+      "sourceGrade": "전설",
+      "slot": "트렁크",
+      "file": "076.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f0f3b6a83ec52505253fba85a18bd808b32528d66a0728af993ea241fb2f6d6a"
+    },
+    {
+      "id": 77,
+      "name": "패왕의 트렁크",
+      "sourceGrade": "전설",
+      "slot": "트렁크",
+      "file": "077.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b3acf3d01ba2941d5e91f70d81e0b6e2704b4409dcd66024e4d5977f0b0a4760"
+    },
+    {
+      "id": 78,
+      "name": "천상의 트렁크",
+      "sourceGrade": "신화",
+      "slot": "트렁크",
+      "file": "078.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "4e96962211efbeb60baca476a8bde6f4acecceb06a69a514bbee32e8f46397f1"
+    },
+    {
+      "id": 79,
+      "name": "무패의 트렁크",
+      "sourceGrade": "신화",
+      "slot": "트렁크",
+      "file": "079.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "83a3cf95e579f4053a0bd67b4832ce097d4fb828df4bc531025340c5d038143d"
+    },
+    {
+      "id": 80,
+      "name": "연습생의 글러브",
+      "sourceGrade": "노멀",
+      "slot": "글러브",
+      "file": "080.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "211813163b5c7c772e12159363330967af3c739f6df9dd6fb4f6489bfd888135"
+    },
+    {
+      "id": 81,
+      "name": "체육관의 글러브",
+      "sourceGrade": "노멀",
+      "slot": "글러브",
+      "file": "081.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "326c2a2ffbd875299093a1bf58a90aa7307ed9ebcb777a4ba7b6291a6325e785"
+    },
+    {
+      "id": 82,
+      "name": "가죽 글러브",
+      "sourceGrade": "노멀",
+      "slot": "글러브",
+      "file": "082.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "eb0c80ac2a3ddf2adeb2a0f8645b7dec8d888a56dfa0337bc72064bb9e6708e1"
+    },
+    {
+      "id": 83,
+      "name": "스파링 글러브",
+      "sourceGrade": "노멀",
+      "slot": "글러브",
+      "file": "083.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f16a1dbf23fcf98954fefcad796f4dc910d35f9aed37eacda9b77386e20c81fc"
+    },
+    {
+      "id": 84,
+      "name": "동메달 글러브",
+      "sourceGrade": "노멀",
+      "slot": "글러브",
+      "file": "084.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "2f0f842e29305a777f1e9cca477fc0c919ee3e96de910e37b28fe1e8a8f9e980"
+    },
+    {
+      "id": 85,
+      "name": "도전자의 글러브",
+      "sourceGrade": "매직",
+      "slot": "글러브",
+      "file": "085.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "5e47835bb6a5eb2976e73bfd6664daf04829f0fe7f7e5b56e4943f7208f5d101"
+    },
+    {
+      "id": 86,
+      "name": "질풍 글러브",
+      "sourceGrade": "매직",
+      "slot": "글러브",
+      "file": "086.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f9f51fbb3d44a5fe9107b80e131dbcad9c6939605a840397d82b2a695cf68622"
+    },
+    {
+      "id": 87,
+      "name": "철벽 글러브",
+      "sourceGrade": "매직",
+      "slot": "글러브",
+      "file": "087.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3afc64419330a93b9b26e91c5aada9a38fbae318d5d6a72042a7a39db9704cb5"
+    },
+    {
+      "id": 88,
+      "name": "서리 글러브",
+      "sourceGrade": "매직",
+      "slot": "글러브",
+      "file": "088.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "dd0f73e949872d2650ad87ae4fc0d36c86bc26162d88aa77eabf1b18df076ea3"
+    },
+    {
+      "id": 89,
+      "name": "뇌전 글러브",
+      "sourceGrade": "희귀",
+      "slot": "글러브",
+      "file": "089.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "a1ad43e7bd7a0f070074e944c13a724858465ae862d33822922c7f31d7ae4abf"
+    },
+    {
+      "id": 90,
+      "name": "맹호 글러브",
+      "sourceGrade": "희귀",
+      "slot": "글러브",
+      "file": "090.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f43d170dfe2e415240bb7dab64a89073da678fef054b77d35c71ff05026bf8ec"
+    },
+    {
+      "id": 91,
+      "name": "혜성 글러브",
+      "sourceGrade": "희귀",
+      "slot": "글러브",
+      "file": "091.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "78ce0e04ffcdc0a1175655aea955d86a05ebe689d18d4fa7e3ea0da9f89dc770"
+    },
+    {
+      "id": 92,
+      "name": "월광 글러브",
+      "sourceGrade": "희귀",
+      "slot": "글러브",
+      "file": "092.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ecd21075f9accf6ada208523e7a3e31a2b3a3e46465a486c0083b0ebc83d4066"
+    },
+    {
+      "id": 93,
+      "name": "폭풍 글러브",
+      "sourceGrade": "에픽",
+      "slot": "글러브",
+      "file": "093.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "2b7b97942fc0b6fcbe07e048109ec807b592f6fe61b366d3b1c3764deafe85fc"
+    },
+    {
+      "id": 94,
+      "name": "불사조 글러브",
+      "sourceGrade": "에픽",
+      "slot": "글러브",
+      "file": "094.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "286e344552ea2d19d62d3df4f2fff5444e4fae7ec1e229f08214fe253175c3e1"
+    },
+    {
+      "id": 95,
+      "name": "태양 글러브",
+      "sourceGrade": "에픽",
+      "slot": "글러브",
+      "file": "095.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3420a0994515e5a30d18856044d20060d298fe2499202994fe97ae8c58b8f47a"
+    },
+    {
+      "id": 96,
+      "name": "챔피언의 글러브",
+      "sourceGrade": "전설",
+      "slot": "글러브",
+      "file": "096.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "7bf1dc854618648c0964d190976b44b9e0c9261c25e056d3c5501e4d7e5ae02e"
+    },
+    {
+      "id": 97,
+      "name": "패왕의 글러브",
+      "sourceGrade": "전설",
+      "slot": "글러브",
+      "file": "097.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d7204b6c25d07f8fa1496af7eecc3ad4dd602168fae1577a1ad4b1d60602bba4"
+    },
+    {
+      "id": 98,
+      "name": "천상의 글러브",
+      "sourceGrade": "신화",
+      "slot": "글러브",
+      "file": "098.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "5f7ecec427ee4d5f67c5c2357429da34c4a033d07b83a11ef5a1b125288d5fed"
+    },
+    {
+      "id": 99,
+      "name": "무패의 글러브",
+      "sourceGrade": "신화",
+      "slot": "글러브",
+      "file": "099.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "a5c8c65bf31821c26046459c216b87db823f8b19ab896a1d28523697b2086f1b"
+    },
+    {
+      "id": 100,
+      "name": "연습생의 벨트",
+      "sourceGrade": "노멀",
+      "slot": "벨트",
+      "file": "100.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "97a8d607ed22edc7fae2f0af6e225dc67cf7f99447276344d41073640a68d169"
+    },
+    {
+      "id": 101,
+      "name": "체육관의 벨트",
+      "sourceGrade": "노멀",
+      "slot": "벨트",
+      "file": "101.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d686bad4e4a2d899b4d348c17fb8cb9b80abe701c78f1232e2cd1c1a040b594a"
+    },
+    {
+      "id": 102,
+      "name": "가죽 벨트",
+      "sourceGrade": "노멀",
+      "slot": "벨트",
+      "file": "102.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f26fad7d303c3b7b287ff69cc72fb479191914b9eafd02c823966edc66d8285e"
+    },
+    {
+      "id": 103,
+      "name": "스파링 벨트",
+      "sourceGrade": "노멀",
+      "slot": "벨트",
+      "file": "103.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b9ffc246cdb3a9836db0fc1abca37585f321dbc28363d5ef83f97905faf1778c"
+    },
+    {
+      "id": 104,
+      "name": "동메달 벨트",
+      "sourceGrade": "노멀",
+      "slot": "벨트",
+      "file": "104.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "cc3584b023d25a30c971b362e3ee55375cfe0487c50cd15dbff27dbb1a083ea4"
+    },
+    {
+      "id": 105,
+      "name": "도전자의 벨트",
+      "sourceGrade": "매직",
+      "slot": "벨트",
+      "file": "105.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "bc67866f952e01697ca0b3cbcfbd771b8ca9a03b57644734582e9770592b0e69"
+    },
+    {
+      "id": 106,
+      "name": "질풍 벨트",
+      "sourceGrade": "매직",
+      "slot": "벨트",
+      "file": "106.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d203519bf2fc7acaeab75e8f45cfd20f8d6b31e6681d6768f515b6ab6b308360"
+    },
+    {
+      "id": 107,
+      "name": "철벽 벨트",
+      "sourceGrade": "매직",
+      "slot": "벨트",
+      "file": "107.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9d2629175fb91e79bb56c63d4c3de2f7a45728f3e5cc17fb8ce8543c9f768465"
+    },
+    {
+      "id": 108,
+      "name": "서리 벨트",
+      "sourceGrade": "매직",
+      "slot": "벨트",
+      "file": "108.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "16fa703db05c94f992e01ea15a74282177ab641d8538dadf361fdd7ee0879c1a"
+    },
+    {
+      "id": 109,
+      "name": "뇌전 벨트",
+      "sourceGrade": "희귀",
+      "slot": "벨트",
+      "file": "109.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "54a0a9a5ff8cc3af50d0ee0024dd8565bbcab7b21488f36a4cf14195f6365200"
+    },
+    {
+      "id": 110,
+      "name": "맹호 벨트",
+      "sourceGrade": "희귀",
+      "slot": "벨트",
+      "file": "110.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e04ac3725a3ef38acf80ed7c14ca1cc5d14b66e4f46fd724acb7c4c298a4a133"
+    },
+    {
+      "id": 111,
+      "name": "혜성 벨트",
+      "sourceGrade": "희귀",
+      "slot": "벨트",
+      "file": "111.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b2bb97feb964b390968f61936202fee68784de6312792aef7c11677eb298ff30"
+    },
+    {
+      "id": 112,
+      "name": "월광 벨트",
+      "sourceGrade": "희귀",
+      "slot": "벨트",
+      "file": "112.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9fb90b28e3fbbc0b5f9e9245a0a3eaf53dd218ff843a773423b9dbb169a71727"
+    },
+    {
+      "id": 113,
+      "name": "폭풍 벨트",
+      "sourceGrade": "에픽",
+      "slot": "벨트",
+      "file": "113.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "eecc5452e27106dc54949c7db1d4dc0b49499a06c64d501085a7cfcd5fd416d1"
+    },
+    {
+      "id": 114,
+      "name": "불사조 벨트",
+      "sourceGrade": "에픽",
+      "slot": "벨트",
+      "file": "114.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "90bc700e20c036f7b673723932ebbc0a2e0dae36400ccde8d2f197242ea6bc05"
+    },
+    {
+      "id": 115,
+      "name": "태양 벨트",
+      "sourceGrade": "에픽",
+      "slot": "벨트",
+      "file": "115.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3bd23e83372f3a900ac996564eb8172c7af3360c96907ec04c114d316d804ce2"
+    },
+    {
+      "id": 116,
+      "name": "챔피언의 벨트",
+      "sourceGrade": "전설",
+      "slot": "벨트",
+      "file": "116.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ed0012093c27428bfb725eb2d816a8e5a1fb98c2ab19af87c118c24c5ace9866"
+    },
+    {
+      "id": 117,
+      "name": "패왕의 벨트",
+      "sourceGrade": "전설",
+      "slot": "벨트",
+      "file": "117.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "19a1c02a2d1890d0b60a0dd047efebb94051f7fa518c5566440763f9da9199d7"
+    },
+    {
+      "id": 118,
+      "name": "천상의 벨트",
+      "sourceGrade": "신화",
+      "slot": "벨트",
+      "file": "118.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "72bf39a382c5a4037b8ffba8fa5a9745f074dad53f02d47febe61b97b5f8b077"
+    },
+    {
+      "id": 119,
+      "name": "무패의 벨트",
+      "sourceGrade": "신화",
+      "slot": "벨트",
+      "file": "119.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f29479680247c6a9a41019e20940b0ec7a4ea2532673686825e17bb256eec57e"
+    },
+    {
+      "id": 120,
+      "name": "연습생의 부적",
+      "sourceGrade": "노멀",
+      "slot": "부적",
+      "file": "120.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "b2c45cfe944b79db4f24b2ec3491f09451adfe0546ee24c12dfafd85e40156ac"
+    },
+    {
+      "id": 121,
+      "name": "체육관의 부적",
+      "sourceGrade": "노멀",
+      "slot": "부적",
+      "file": "121.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e16ea08eb6a327f569e6d4d079d5c3ce169e6b5cc59c0dfa3e4bdf5788b087b8"
+    },
+    {
+      "id": 122,
+      "name": "가죽 부적",
+      "sourceGrade": "노멀",
+      "slot": "부적",
+      "file": "122.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "72305b9e56852572fa804c2a46f748b09f55943c0c2f0a999d0010f329783c7e"
+    },
+    {
+      "id": 123,
+      "name": "스파링 부적",
+      "sourceGrade": "노멀",
+      "slot": "부적",
+      "file": "123.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d340332e4255c2cd6a29169b42019609e72f84a4dcbc9ca81a6d4a494e15cf20"
+    },
+    {
+      "id": 124,
+      "name": "동메달 부적",
+      "sourceGrade": "노멀",
+      "slot": "부적",
+      "file": "124.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "3644b2b784d144ad52d6c468ae7475120e2b92e52194de2383511cf129442c60"
+    },
+    {
+      "id": 125,
+      "name": "도전자의 부적",
+      "sourceGrade": "매직",
+      "slot": "부적",
+      "file": "125.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "66055b744ab8bd4919a91f08f13c36b71a139c510af1e344a0d6d83424767ccd"
+    },
+    {
+      "id": 126,
+      "name": "질풍 부적",
+      "sourceGrade": "매직",
+      "slot": "부적",
+      "file": "126.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "226ca84a8354f41ae0ecb692bd2a31d6394bc3150326e5de565e2cdafe006233"
+    },
+    {
+      "id": 127,
+      "name": "철벽 부적",
+      "sourceGrade": "매직",
+      "slot": "부적",
+      "file": "127.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "6047b1d9ca35acc215d138c8339e8295d540be7a19993421af001b00ff14a532"
+    },
+    {
+      "id": 128,
+      "name": "서리 부적",
+      "sourceGrade": "매직",
+      "slot": "부적",
+      "file": "128.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "424e77f94ac1644c977e2237b589581312e32cdf34feac455c522baec49b2260"
+    },
+    {
+      "id": 129,
+      "name": "뇌전 부적",
+      "sourceGrade": "희귀",
+      "slot": "부적",
+      "file": "129.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "bf3c839e0e0f5f0ffe0ac4bd919d9bea6ce2c994046b5e2b2d0987a884e40dcd"
+    },
+    {
+      "id": 130,
+      "name": "맹호 부적",
+      "sourceGrade": "희귀",
+      "slot": "부적",
+      "file": "130.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "75417b3e1c8b4d92e8dca7b9a1ae9b295bd1ee170c10dd2fa30058cb31a9c061"
+    },
+    {
+      "id": 131,
+      "name": "혜성 부적",
+      "sourceGrade": "희귀",
+      "slot": "부적",
+      "file": "131.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "ea601d1bf5600465ab57ad37351a5de0f9bf47b9bfc79dcd301e22ee94b6f669"
+    },
+    {
+      "id": 132,
+      "name": "월광 부적",
+      "sourceGrade": "희귀",
+      "slot": "부적",
+      "file": "132.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "46e8730c52401730e5b5d61cdd074dd2539205e4c446be694a6874ae980a63d2"
+    },
+    {
+      "id": 133,
+      "name": "폭풍 부적",
+      "sourceGrade": "에픽",
+      "slot": "부적",
+      "file": "133.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "97d059f8fbe2de02579c809fe62aacdb74558055978f3a784a0eb1ef5fca122b"
+    },
+    {
+      "id": 134,
+      "name": "불사조 부적",
+      "sourceGrade": "에픽",
+      "slot": "부적",
+      "file": "134.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "e9ce34c936441bb018c5d5bdc91848d32aaa61d074bf5503aed215f031a1b21e"
+    },
+    {
+      "id": 135,
+      "name": "태양 부적",
+      "sourceGrade": "에픽",
+      "slot": "부적",
+      "file": "135.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "f3fcc64266ff17a194eefa6e425ffd7385426a532bcb7bcedf56f61c3ab7c470"
+    },
+    {
+      "id": 136,
+      "name": "챔피언의 부적",
+      "sourceGrade": "전설",
+      "slot": "부적",
+      "file": "136.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "db4949aefc097c8837f2b33d9dc6ac73cf3f91ae57a0264a1a7be293739f90c0"
+    },
+    {
+      "id": 137,
+      "name": "패왕의 부적",
+      "sourceGrade": "전설",
+      "slot": "부적",
+      "file": "137.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d16b2b5e67ad73bfdcc19d54e3494d19e9a8718661447c4ba26f57bbe8fe8673"
+    },
+    {
+      "id": 138,
+      "name": "천상의 부적",
+      "sourceGrade": "신화",
+      "slot": "부적",
+      "file": "138.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "d8e6e29deb1a58f8dae6f65caf81c5817d6dcdee95292ef79aa3e0d913e6dc7e"
+    },
+    {
+      "id": 139,
+      "name": "무패의 부적",
+      "sourceGrade": "신화",
+      "slot": "부적",
+      "file": "139.png",
+      "width": 120,
+      "height": 120,
+      "sha256": "9f67cd6201e5891641f0fb92dd9b600c66756c5e979398a81b426791fdda9fc6"
+    }
+  ]
+}

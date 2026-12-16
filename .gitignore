@@ -1,0 +1,16 @@
+# Local snapshots and generated share files
+backup/
+outputs/*.zip
+.syntaxos/
+work/*.tmp
+.DS_Store
+node_modules/
+# Node and Capacitor build output
+app/www/
+android/app/src/main/assets/public/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/capacitor-cordova-android-plugins/
+outputs/boxer-rush-dev.html

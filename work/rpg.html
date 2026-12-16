@@ -1,0 +1,259 @@
+<div id="bootSplash" role="status"><img id="bootBrand" alt="" hidden><b>BOXER RUSH</b><span>불러오는 중…</span></div>
+<template id="combatScoreTemplate">
+  <header id="combatScoreboard" aria-label="복서 전투 현황">
+    <div class="combatScoreMain">
+      <button id="combatRecord" type="button" data-action="record" aria-label="전투 기록 열기"><span id="combatPortraitMount"></span></button>
+      <button type="button" class="combatIdentity" id="campaignEntry" aria-haspopup="dialog" aria-controls="panel" aria-label="챔피언의 길 진행 보기">
+        <span class="combatIdentityLine"><b id="stage"></b><span class="combatPower">전투력 <b id="powerHud"></b></span></span>
+        <span class="combatLocation"><strong id="routeHint"></strong><span id="stageSteps" aria-hidden="true"></span></span>
+      </button>
+      <div class="combatVitals">
+        <div><span>체력</span><b id="combatHpValue"></b></div>
+        <progress id="combatHp" max="1" value="1" aria-label="복서 체력"></progress>
+      </div>
+    </div>
+    <button type="button" class="combatWallet" data-action="loot" aria-label="보유 재화와 장비 보기">
+      <span><span id="combatGoldLabel">골드</span><b id="gold"></b></span>
+      <span><span id="combatMetalLabel">금속 조각</span><b id="ore"></b></span>
+      <span><span id="combatRubyLabel">루비</span><b id="rubyHud"></b></span>
+    </button>
+  </header>
+  <section id="combatRoundHud" aria-label="전투 목표">
+    <div class="combatRoundHead">
+      <span class="combatRoundName"><span id="combatRoundLabel">웨이브</span><b id="wave"></b></span>
+      <span id="combatAuto"></span>
+    </div>
+    <progress id="waveBar" max="1" value="0" aria-label="현재 목표 진행률"></progress>
+    <div class="combatRoundGoal"><b id="goal"></b><span id="combatRoundDetail"></span></div>
+    <div id="combatWarning" role="status" aria-live="assertive"></div>
+  </section>
+</template>
+<div id="combatStates" aria-live="off"></div>
+<div id="tutorialBar" hidden>
+  <span id="tutorialStep" role="status"></span>
+  <button id="tutorialSkip" type="button" aria-label="손가락 튜토리얼 건너뛰기">건너뛰기</button>
+</div>
+<div id="tutorialFocus" hidden>
+ <div id="tutorialTip" role="status" aria-atomic="true"></div>
+ <div id="tutorialHand" aria-hidden="true">
+  <svg viewBox="0 0 52 60" fill="none" stroke="#0a1930" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#fffaf1" d="M13 31V7a5 5 0 0 1 10 0v12q6-5 10 1 6-3 9 3 7-1 7 6v6q0 6-6 13H20L5 33q-5-6 1-9 3-1 7 4"/>
+    <path fill="#b3cce6" stroke="none" d="M6 30l15 11h18q7-3 9-13v7q0 6-6 12H21L6 32z"/>
+    <path d="M23 16v8m10-4v6m9-3v5M13 28l3 4"/>
+    <path fill="#46b6ff" d="M18 46h27v11H18z"/>
+    <path stroke="#ffe289" stroke-width="3" d="M22 51h9"/>
+    <path stroke="#fff" d="M39 51h1"/>
+  </svg>
+ </div>
+</div>
+<div id="fieldGuide">
+  <button id="questOpen" type="button" aria-haspopup="dialog" aria-controls="questWindow">
+    <svg viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke-linejoin="round" stroke-width="2">
+      <path fill="#a97131" stroke="#071626" d="M4 4h24v26H4z"/>
+      <path fill="#fff1c9" stroke="#ffbc56" d="M7 7h18v20H7z"/>
+      <path fill="#6580a2" stroke="#102643" d="M10 8V3h3q3-5 6 0h3v5z"/>
+      <path d="M10 15l4 4 8-8" stroke="#12835b" stroke-width="3"/>
+      <path d="M10 23h12" stroke="#966943"/>
+    </svg>
+    퀘스트<span id="questBadge" hidden></span>
+  </button>
+  <button type="button" id="guideAction" aria-haspopup="dialog">
+    <span class="guideText"><small id="guideHint"></small><strong id="guideTitle"></strong></span>
+    <span id="guideTarget"></span>
+  </button>
+  <button type="button" id="guideToggle" aria-controls="guideAction" aria-expanded="true" aria-label="목표 접기"></button>
+</div>
+<dialog id="questWindow" aria-labelledby="questTitle">
+  <header class="uiDialogHeader">
+    <h2 id="questTitle">퀘스트</h2>
+    <button id="questClose" type="button" aria-label="퀘스트 닫기">×</button>
+  </header>
+  <div id="questTabs" role="group" aria-label="퀘스트 종류">
+    <button id="questGuide" data-quest-tab="guide">가이드</button>
+    <button data-quest-tab="daily">일일</button>
+    <button data-quest-tab="weekly">주간</button>
+    <button data-quest-tab="repeat">반복</button>
+  </div>
+  <section id="questSummary">
+    <div><strong id="questHeading"></strong><b id="questTotal"></b></div>
+    <progress id="questMeter" aria-label="퀘스트 진행도"></progress>
+    <p id="questRule"></p>
+  </section>
+  <div id="questList" tabindex="0" aria-label="퀘스트 목록"></div>
+  <footer id="questFooter">
+    <div id="questPayout" role="status"></div>
+    <button id="questClaimAll" type="button">보상 받기</button>
+  </footer>
+</dialog>
+<button id="bossDebrief" type="button" hidden>보스 공략 보기</button>
+<details id="bookComparison" hidden>
+  <summary><span id="bookChangeLabel"></span><span class="bookChangeTotals" aria-live="polite"><span id="bookChangeStats"></span><span id="bookLinkCount"></span></span></summary>
+  <div id="bookChanges"></div>
+</details>
+<section id="bookBossCoach" hidden aria-labelledby="bookBossName">
+  <h3 id="bookBossName"></h3>
+  <p id="bookBossHint"></p>
+  <div class="bookBossActions">
+    <button id="bookBossApply" type="button" hidden></button>
+    <button id="bookBossRetry" type="button" hidden>같은 보스 재도전</button>
+  </div>
+</section>
+<button id="bossEntrance" type="button" hidden>
+  <img id="bossSpeakerArt" alt="">
+  <span class="bossSpeech"><span><strong id="bossSpeaker"></strong><small>건너뛰기 ▸</small></span>
+    <span id="bossLine" aria-live="polite"></span>
+  </span>
+</button>
+<section id="chapterClear" aria-labelledby="clearTitle" aria-live="polite" hidden>
+  <header><span id="clearFrom">보스 격파</span><strong id="clearTitle"></strong></header>
+  <p id="clearLoot"></p>
+  <small id="clearNext" hidden></small>
+  <dl>
+    <div id="clearGoldRow"><dt>사냥 골드</dt><dd id="clearGold"></dd></div>
+    <div id="clearMetalRow"><dt>던전 금속 조각</dt><dd id="clearMetal"></dd></div>
+    <div id="clearSkillRow"><dt>던전 스킬 조각</dt><dd id="clearSkill"></dd></div>
+    <div id="clearDailyRow"><dt>일일 제련석</dt><dd id="clearDaily"></dd></div>
+  </dl>
+  <footer><button id="clearForge" type="button">대장간 열기</button><button id="clearHunt" type="button">확인</button></footer>
+</section>
+<div id="encounterNotice" role="status" aria-live="polite"></div>
+<div id="invasionPrompt" hidden>
+  <div><strong id="invasionStatus" role="status"></strong> <span id="invasionTimer" aria-hidden="true"></span></div>
+  <div><button id="invasionFocus" type="button">집중 공격</button><button id="invasionIgnore" type="button">계속 사냥</button></div>
+</div>
+<dialog id="contentWindow" aria-labelledby="contentTitle">
+  <header class="uiDialogHeader"><h2 id="contentTitle">콘텐츠 · 던전</h2><small id="dungeonStatus" hidden></small><button id="contentDismiss" type="button" aria-label="콘텐츠 닫기">×</button></header>
+  <div id="contentWallet"></div><div id="contentBody"></div>
+  <button id="contentClose">확인</button>
+</dialog>
+<dialog id="resultWindow" aria-labelledby="resultTitle">
+  <h2 id="resultTitle">도전 결과</h2>
+  <div id="resultItems"></div><p id="resultText"></p>
+  <button id="resultNext" hidden></button>
+  <button id="resultAdvance" hidden></button>
+  <button id="resultClose">확인</button>
+</dialog>
+<dialog id="forge" aria-labelledby="forgeTitle">
+  <header class="uiDialogHeader"><h2 id="forgeTitle">대장간</h2><button id="closeForge" type="button" aria-label="대장간 닫기">×</button></header>
+  <div class="forgeBody" role="region" aria-label="장비 제작" tabindex="0">
+    <section class="forgeStation" aria-label="대장간 레벨과 재화">
+      <div class="forgeSummary">
+        <img id="forgeIcon" alt="">
+        <div><span>대장간 레벨</span><strong id="forgeLevel">1</strong></div>
+        <div class="forgeBalance"><span>보유 제련석</span><strong id="forgeBalance">0</strong></div>
+      </div>
+      <div class="forgeProgressLine">
+        <label for="forgeProgress">레벨 진행</label><b id="forgeProgressText"></b>
+      </div>
+      <progress id="forgeProgress" max="1" value="0" aria-describedby="forgeProgressText"></progress>
+      <p id="forgeUnlock"></p>
+      <div class="forgeRareMilestone">
+        <div>
+          <strong id="forgeRareUnlock"></strong>
+          <span id="forgeRareOdds"></span>
+          <span id="forgeRareReward"></span>
+        </div>
+        <b id="forgeRareStatus"></b>
+      </div>
+    </section>
+    <div id="forgeStartActions" class="forgeActions">
+      <button type="button" id="forgeOne">제작 1회 · 제련석 5개</button>
+      <button type="button" id="forgeTen">제작 10회 · 제련석 50개</button>
+    </div>
+    <p id="forgeShortfall" role="status"></p>
+    <section id="forgeWork" aria-labelledby="forgeWorkTitle" hidden>
+      <div class="forgeWorkHeader">
+        <div><h3 id="forgeWorkTitle" tabindex="-1">제작 중</h3><p id="forgeWorkCount"></p></div>
+        <button type="button" id="forgeFinish">바로 완성</button>
+      </div>
+      <p id="forgeRefineRule"></p>
+      <p id="forgeWorkFeedback" role="status"></p>
+      <ol id="forgeWorkList" role="list"></ol>
+    </section>
+    <section id="forgeSources" aria-labelledby="forgeSourcesTitle">
+      <h3 id="forgeSourcesTitle">제련석 얻는 곳</h3>
+      <div class="forgeSourceLine">
+        <div>
+          <p>재료 던전 클리어 <b id="forgeDungeonReward"></b></p>
+          <small id="forgeDungeonLimit"></small>
+          <small id="forgeDungeonQuota"></small>
+        </div>
+        <button type="button" id="forgeDungeon">던전 이동</button>
+      </div>
+      <div class="forgeSourceLine">
+        <div><p><span id="forgeBossLabel"></span> <b id="forgeBossReward"></b></p>
+          <small id="forgeBossRules"></small></div>
+      </div>
+      <div class="forgeSourceLine">
+        <div><p>레이드 승리 <b id="forgeRaidReward"></b></p><small id="forgeRaidQuota"></small></div>
+        <button type="button" id="forgeRaid">레이드 이동</button>
+      </div>
+      <div class="forgeSourceLine">
+        <div><p>다음 일일 정산 <b id="forgeDailyReward"></b></p><small id="forgeDailyQuota"></small></div>
+      </div>
+    </section>
+    <section id="forgeResults" aria-labelledby="forgeResultTitle" hidden>
+      <div class="forgeResultHeader">
+        <h3 id="forgeResultTitle">최근 제작 결과</h3>
+        <button type="button" id="forgeBag">가방 이동</button>
+      </div>
+      <p id="forgeResultStatus" aria-live="polite" aria-atomic="true" tabindex="-1"></p>
+      <p id="forgeEquipFeedback" role="status" tabindex="-1"></p>
+      <ol id="forgeResultList" role="list"></ol>
+    </section>
+    <details class="forgeOdds">
+      <summary>등급별 제작 확률</summary>
+      <dl id="forgeOddsList"></dl>
+    </details>
+  </div>
+  <section id="forgeFx" aria-labelledby="forgeFxTitle" hidden>
+    <div class="forgeFxPanel">
+      <div id="forgeFxStage" aria-hidden="true">
+        <span class="forgeFxHeat"></span>
+        <span class="forgeFxSweep"></span>
+        <span class="forgeFxAnvil"></span>
+        <span class="forgeFxHammer"></span>
+        <span class="forgeFxSparks"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <img id="forgeFxItem" alt="">
+      </div>
+      <div class="forgeFxCaption" role="status" aria-atomic="true">
+        <h3 id="forgeFxTitle"></h3>
+        <p id="forgeFxDetail"></p>
+      </div>
+      <div id="forgeFxBonus" hidden>
+        <img id="forgeFxBonusItem" alt="">
+        <div><b id="forgeFxBonusLabel">완성 장비</b><span id="forgeFxBonusName"></span></div>
+      </div>
+      <button id="forgeFxSkip" type="button">건너뛰기</button>
+    </div>
+  </section>
+</dialog>
+<dialog id="sleepScreen" aria-labelledby="sleepTitle">
+  <div class="sleepDashboard">
+    <header class="sleepHeader">
+      <div><h2 id="sleepTitle">절전 모드</h2><p id="sleepStage"></p></div>
+      <div class="sleepTime"><span>현재 시각</span><span id="sleepClock">--:--</span></div>
+    </header>
+    <p id="sleepStatus"></p>
+    <dl class="sleepCombat">
+      <div><dt>처치</dt><dd id="sleepKills">0</dd></div>
+      <div><dt>분당 처치</dt><dd id="sleepRate">0</dd></div>
+      <div><dt>경과 시간</dt><dd id="sleepElapsed">00:00:00</dd></div>
+    </dl>
+    <section class="sleepRewards" aria-labelledby="sleepRewardsTitle">
+      <h3 id="sleepRewardsTitle">획득 보상</h3>
+      <dl>
+        <div><dt>골드</dt><dd id="sleepGold">0</dd></div>
+        <div><dt>금속 조각</dt><dd id="sleepMetal">0</dd></div>
+        <div><dt>제련석</dt><dd id="sleepStones">0</dd></div>
+        <div><dt>스킬 조각</dt><dd id="sleepSkill">0</dd></div>
+        <div><dt>스킨 조각</dt><dd id="sleepSkin">0</dd></div>
+        <div><dt>훈련 포인트</dt><dd id="sleepTraining">0</dd></div>
+      </dl>
+    </section>
+    <div id="sleepSlider">
+      <span id="sleepSlideHint">밀어서 절전 모드 해제</span>
+      <button type="button" id="wakeGame" aria-label="절전 모드 해제" aria-describedby="sleepSlideHint"></button>
+    </div>
+  </div>
+</dialog>

@@ -1,0 +1,42 @@
+/* Paid product previews share the same action sizes and equipment comparison as the forge. */
+#shopWindow #shopTabs{grid-template-columns:repeat(4,minmax(0,1fr))}
+#shopWindow #shopTabs button{padding:3px 1px;font-size:var(--ui-label)}
+#shopWindow #wallet{grid-template-columns:repeat(3,minmax(0,1fr))}
+#shopWindow #wallet strong{font-size:var(--ui-copy)}
+#shopWindow #wallet b:first-child strong{color:var(--ui-accent)}
+#shopWindow .shopCard{align-items:start}
+#shopWindow .shopDetail{white-space:pre-line}
+#shopWindow .shopBuy{grid-column:1/-1;margin:0}
+#shopWindow .shopConfirm{
+ flex:1 0 100%;margin:0;color:var(--ui-accent);font-size:var(--ui-copy);line-height:1.45;
+}
+#shopWindow #wares>button{
+ width:100%;min-height:var(--ui-control);margin-top:7px;border:1px solid var(--ui-line);
+ color:var(--ui-text);background:var(--ui-panel);border-radius:6px;font-size:var(--ui-copy);
+}
+#shopWindow .shopBuy button{font-size:var(--ui-copy);overflow-wrap:anywhere}
+#shopWindow .shopBuy .shopPrimary:enabled{
+ color:var(--ui-ink);background:var(--ui-accent) var(--ui-action);border-color:#ffe79e;
+ box-shadow:inset 0 -2px 0 #ad671a70;text-shadow:none;font-weight:800;
+}
+#shopWindow .shopBuy button:disabled{
+ opacity:1;filter:none;color:var(--ui-muted);background:var(--ui-base);border-color:var(--ui-line);box-shadow:none;
+}
+#shopWindow .shopPicker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+#shopWindow .shopPicker label{display:grid;min-width:0;gap:4px;color:var(--ui-muted);font-size:var(--ui-label)}
+#shopWindow .shopPicker :is(label:last-of-type,.gearSelection){grid-column:1/-1}
+#shopWindow .shopPicker select{
+ min-width:0;width:100%;height:var(--ui-control);border:1px solid var(--ui-line);border-radius:5px;padding:4px;
+ font:inherit;font-size:var(--ui-copy);font-weight:700;background:var(--ui-panel);color:var(--ui-text);color-scheme:dark;
+}
+#shopWindow .shopSteps{
+ list-style:none;padding:0;margin:0;background:var(--ui-panel);border:1px solid var(--ui-line);
+ border-radius:7px;font-size:var(--ui-label);line-height:1.45;font-variant-numeric:tabular-nums;
+}
+#shopWindow .shopSteps li{
+ display:grid;grid-template-columns:2.3em minmax(0,1fr) auto;align-items:center;
+ gap:6px;padding:8px;color:var(--ui-muted);
+}
+#shopWindow .shopSteps li+li{border-top:1px solid var(--ui-line)}
+#shopWindow .shopSteps .reached{color:var(--ui-text)}
+#shopWindow .shopSteps .reached strong{color:var(--ui-positive)}

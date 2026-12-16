@@ -1,0 +1,22 @@
+{
+  "name": "boxer-rush",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Boxer Rush idle RPG prototype",
+  "scripts": {
+    "check": "node --check work/topview.js && node --check work/rpg.js && node --check work/quests.js && node --check work/opening.js",
+    "build": "node work/build.mjs",
+    "build:dev": "node work/build.mjs --dev",
+    "sim": "node work/tools/economy-sim.js",
+    "www": "node work/tools/prepare-www.mjs",
+    "android:sync": "npm run build && npm run www && npx cap sync android",
+    "android:open": "npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.3",
+    "@capacitor/core": "8.6.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.3"
+  }
+}

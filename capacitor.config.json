@@ -1,0 +1,8 @@
+{
+  "appId": "com.boxerrush.game",
+  "appName": "Boxer Rush",
+  "webDir": "app/www",
+  "android": {
+    "backgroundColor": "#140c1c"
+  }
+}

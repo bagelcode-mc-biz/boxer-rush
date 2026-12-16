@@ -1,0 +1,1409 @@
+{
+  "assets": {
+    "arenaChampion": {
+      "file": "runtime/arenaChampion.webp",
+      "width": 480,
+      "height": 480
+    },
+    "arenaColossus": {
+      "file": "runtime/arenaColossus.webp",
+      "width": 480,
+      "height": 480
+    },
+    "arenaRaid": {
+      "file": "runtime/arenaRaid.webp",
+      "width": 480,
+      "height": 480
+    },
+    "arenaDungeon": {
+      "file": "runtime/arenaDungeon.webp",
+      "width": 480,
+      "height": 480
+    },
+    "arenaTrial": {
+      "file": "runtime/arenaTrial.webp",
+      "width": 480,
+      "height": 480
+    },
+    "arenaDummy": {
+      "file": "runtime/arenaDummy.webp",
+      "width": 480,
+      "height": 480
+    },
+    "hero": {
+      "file": "runtime/hero.webp",
+      "width": 384,
+      "height": 288
+    },
+    "hood": {
+      "file": "runtime/hood.webp",
+      "width": 384,
+      "height": 288
+    },
+    "school": {
+      "file": "runtime/school.webp",
+      "width": 384,
+      "height": 288
+    },
+    "boss": {
+      "file": "runtime/boss.webp",
+      "width": 384,
+      "height": 288
+    },
+    "colossus": {
+      "file": "runtime/colossus.webp",
+      "width": 384,
+      "height": 288
+    },
+    "heroBlue": {
+      "file": "runtime/heroBlue.webp",
+      "width": 384,
+      "height": 288
+    },
+    "heroCrimson": {
+      "file": "runtime/heroCrimson.webp",
+      "width": 384,
+      "height": 288
+    },
+    "heroGold": {
+      "file": "runtime/heroGold.webp",
+      "width": 384,
+      "height": 288
+    },
+    "goblinGold": {
+      "file": "runtime/goblinGold.webp",
+      "width": 384,
+      "height": 288
+    },
+    "goblinGear": {
+      "file": "runtime/goblinGear.webp",
+      "width": 384,
+      "height": 288
+    },
+    "goblinForge": {
+      "file": "runtime/goblinForge.webp",
+      "width": 384,
+      "height": 288
+    },
+    "eventMob": {
+      "file": "runtime/eventMob.webp",
+      "width": 384,
+      "height": 288
+    },
+    "invader": {
+      "file": "runtime/invader.webp",
+      "width": 384,
+      "height": 288
+    },
+    "raidGuard": {
+      "file": "runtime/raidGuard.webp",
+      "width": 384,
+      "height": 288
+    },
+    "raidOpener": {
+      "file": "runtime/raidOpener.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitHero": {
+      "file": "runtime/portraitHero.webp",
+      "width": 160,
+      "height": 160
+    },
+    "portraitBlue": {
+      "file": "runtime/portraitBlue.webp",
+      "width": 160,
+      "height": 160
+    },
+    "portraitCrimson": {
+      "file": "runtime/portraitCrimson.webp",
+      "width": 160,
+      "height": 160
+    },
+    "portraitGold": {
+      "file": "runtime/portraitGold.webp",
+      "width": 160,
+      "height": 160
+    },
+    "portraitChampion": {
+      "file": "runtime/portraitChampion.webp",
+      "width": 160,
+      "height": 160
+    },
+    "portraitColossus": {
+      "file": "runtime/portraitColossus.webp",
+      "width": 160,
+      "height": 160
+    },
+    "fxHit": {
+      "file": "runtime/fxHit.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxHook": {
+      "file": "runtime/fxHook.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxRush": {
+      "file": "runtime/fxRush.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxUpper": {
+      "file": "runtime/fxUpper.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxCross": {
+      "file": "runtime/fxCross.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxWave": {
+      "file": "runtime/fxWave.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxGuard": {
+      "file": "runtime/fxGuard.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxEvade": {
+      "file": "runtime/fxEvade.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxArmorBreak": {
+      "file": "runtime/fxArmorBreak.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxMark": {
+      "file": "runtime/fxMark.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxOpening": {
+      "file": "runtime/fxOpening.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxLoot": {
+      "file": "runtime/fxLoot.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxLevel": {
+      "file": "runtime/fxLevel.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxSpawn": {
+      "file": "runtime/fxSpawn.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxCrit": {
+      "file": "runtime/fxCrit.webp",
+      "width": 144,
+      "height": 144
+    },
+    "fxDown": {
+      "file": "runtime/fxDown.webp",
+      "width": 144,
+      "height": 144
+    },
+    "skill-jab": {
+      "file": "runtime/skill-jab.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-shockHook": {
+      "file": "runtime/skill-shockHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-meteorRush": {
+      "file": "runtime/skill-meteorRush.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-uppercut": {
+      "file": "runtime/skill-uppercut.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-crossCounter": {
+      "file": "runtime/skill-crossCounter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-blastWave": {
+      "file": "runtime/skill-blastWave.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-afterimage": {
+      "file": "runtime/skill-afterimage.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-ironStomp": {
+      "file": "runtime/skill-ironStomp.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-sweepMastery": {
+      "file": "runtime/skill-sweepMastery.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-dashInstinct": {
+      "file": "runtime/skill-dashInstinct.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-recoveryBreath": {
+      "file": "runtime/skill-recoveryBreath.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-bossHunter": {
+      "file": "runtime/skill-bossHunter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-meteorTrail": {
+      "file": "runtime/skill-meteorTrail.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-toughGuard": {
+      "file": "runtime/skill-toughGuard.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-goldRush": {
+      "file": "runtime/skill-goldRush.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-steelJab": {
+      "file": "runtime/skill-steelJab.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-comboInstinct": {
+      "file": "runtime/skill-comboInstinct.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-heavyHook": {
+      "file": "runtime/skill-heavyHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-pressureRhythm": {
+      "file": "runtime/skill-pressureRhythm.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-rampageStep": {
+      "file": "runtime/skill-rampageStep.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-doubleJab": {
+      "file": "runtime/skill-doubleJab.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-oneTwo": {
+      "file": "runtime/skill-oneTwo.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-bodyBlow": {
+      "file": "runtime/skill-bodyBlow.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-doubleHook": {
+      "file": "runtime/skill-doubleHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-slipStraight": {
+      "file": "runtime/skill-slipStraight.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-highGuard": {
+      "file": "runtime/skill-highGuard.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-checkHook": {
+      "file": "runtime/skill-checkHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-feintOneTwo": {
+      "file": "runtime/skill-feintOneTwo.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-oneTwoRhythm": {
+      "file": "runtime/skill-oneTwoRhythm.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-leadHand": {
+      "file": "runtime/skill-leadHand.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-torque": {
+      "file": "runtime/skill-torque.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-guardBreaker": {
+      "file": "runtime/skill-guardBreaker.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-hookArc": {
+      "file": "runtime/skill-hookArc.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-headMovement": {
+      "file": "runtime/skill-headMovement.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-lightFeet": {
+      "file": "runtime/skill-lightFeet.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-chinGuard": {
+      "file": "runtime/skill-chinGuard.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-timing": {
+      "file": "runtime/skill-timing.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-counterReady": {
+      "file": "runtime/skill-counterReady.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-deepBreath": {
+      "file": "runtime/skill-deepBreath.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-pacing": {
+      "file": "runtime/skill-pacing.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-overhand": {
+      "file": "runtime/skill-overhand.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-shovelHook": {
+      "file": "runtime/skill-shovelHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-stepIn": {
+      "file": "runtime/skill-stepIn.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-dashJab": {
+      "file": "runtime/skill-dashJab.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-weavingHook": {
+      "file": "runtime/skill-weavingHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-backstepJab": {
+      "file": "runtime/skill-backstepJab.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-parryGuard": {
+      "file": "runtime/skill-parryGuard.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-rushFinish": {
+      "file": "runtime/skill-rushFinish.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-oneTwoHook": {
+      "file": "runtime/skill-oneTwoHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-hitAndRun": {
+      "file": "runtime/skill-hitAndRun.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-counterBlow": {
+      "file": "runtime/skill-counterBlow.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-markBurst": {
+      "file": "runtime/skill-markBurst.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-openingHunt": {
+      "file": "runtime/skill-openingHunt.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-tempoUp": {
+      "file": "runtime/skill-tempoUp.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-pressure": {
+      "file": "runtime/skill-pressure.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-vitalPoint": {
+      "file": "runtime/skill-vitalPoint.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-crowdPress": {
+      "file": "runtime/skill-crowdPress.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-stepBoost": {
+      "file": "runtime/skill-stepBoost.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-reflex": {
+      "file": "runtime/skill-reflex.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-lastRound": {
+      "file": "runtime/skill-lastRound.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-corkscrew": {
+      "file": "runtime/skill-corkscrew.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-pivotRush": {
+      "file": "runtime/skill-pivotRush.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-sidestepHook": {
+      "file": "runtime/skill-sidestepHook.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-shoulderRoll": {
+      "file": "runtime/skill-shoulderRoll.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-fullCounter": {
+      "file": "runtime/skill-fullCounter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-intercept": {
+      "file": "runtime/skill-intercept.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-infight": {
+      "file": "runtime/skill-infight.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-championRound": {
+      "file": "runtime/skill-championRound.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-counterFinish": {
+      "file": "runtime/skill-counterFinish.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-ironCounter": {
+      "file": "runtime/skill-ironCounter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-slipCounter": {
+      "file": "runtime/skill-slipCounter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-combination": {
+      "file": "runtime/skill-combination.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-weakSpot": {
+      "file": "runtime/skill-weakSpot.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-shockReturn": {
+      "file": "runtime/skill-shockReturn.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-heavyFinish": {
+      "file": "runtime/skill-heavyFinish.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-cleanup": {
+      "file": "runtime/skill-cleanup.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-rangeFinder": {
+      "file": "runtime/skill-rangeFinder.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-catchBreath": {
+      "file": "runtime/skill-catchBreath.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-reCounter": {
+      "file": "runtime/skill-reCounter.webp",
+      "width": 96,
+      "height": 96
+    },
+    "skill-nextRound": {
+      "file": "runtime/skill-nextRound.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiShop": {
+      "file": "runtime/uiShop.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiTrain": {
+      "file": "runtime/uiTrain.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiBag": {
+      "file": "runtime/uiBag.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiSkills": {
+      "file": "runtime/uiSkills.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiContent": {
+      "file": "runtime/uiContent.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiDungeon": {
+      "file": "runtime/uiDungeon.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiAttack": {
+      "file": "runtime/uiAttack.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiDefense": {
+      "file": "runtime/uiDefense.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiHealth": {
+      "file": "runtime/uiHealth.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiEvade": {
+      "file": "runtime/uiEvade.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiCritPower": {
+      "file": "runtime/uiCritPower.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiCritRate": {
+      "file": "runtime/uiCritRate.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiSandbag": {
+      "file": "runtime/uiSandbag.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiBarbell": {
+      "file": "runtime/uiBarbell.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiTreadmill": {
+      "file": "runtime/uiTreadmill.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiForge": {
+      "file": "runtime/uiForge.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiGold": {
+      "file": "runtime/uiGold.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiMetal": {
+      "file": "runtime/uiMetal.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiRuby": {
+      "file": "runtime/uiRuby.webp",
+      "width": 96,
+      "height": 96
+    },
+    "uiTicket": {
+      "file": "runtime/uiTicket.webp",
+      "width": 96,
+      "height": 96
+    },
+    "cardTraining": {
+      "file": "runtime/cardTraining.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardChampion": {
+      "file": "runtime/cardChampion.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardSupply": {
+      "file": "runtime/cardSupply.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardRaid": {
+      "file": "runtime/cardRaid.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardDungeon": {
+      "file": "runtime/cardDungeon.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardTrial": {
+      "file": "runtime/cardTrial.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardDummy": {
+      "file": "runtime/cardDummy.webp",
+      "width": 112,
+      "height": 112
+    },
+    "cardPass": {
+      "file": "runtime/cardPass.webp",
+      "width": 112,
+      "height": 112
+    },
+    "brandIcon": {
+      "file": "runtime/brandIcon.webp",
+      "width": 256,
+      "height": 256
+    },
+    "splashArt": {
+      "file": "runtime/splashArt.webp",
+      "width": 540,
+      "height": 800
+    },
+    "streetProp0": {
+      "file": "runtime/streetProp0.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp1": {
+      "file": "runtime/streetProp1.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp2": {
+      "file": "runtime/streetProp2.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp3": {
+      "file": "runtime/streetProp3.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp4": {
+      "file": "runtime/streetProp4.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp5": {
+      "file": "runtime/streetProp5.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp6": {
+      "file": "runtime/streetProp6.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp7": {
+      "file": "runtime/streetProp7.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp8": {
+      "file": "runtime/streetProp8.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp9": {
+      "file": "runtime/streetProp9.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp10": {
+      "file": "runtime/streetProp10.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetProp11": {
+      "file": "runtime/streetProp11.webp",
+      "width": 112,
+      "height": 112
+    },
+    "streetGymFloor": {
+      "file": "runtime/streetGymFloor.webp",
+      "width": 384,
+      "height": 384
+    },
+    "streetGymFront0": {
+      "file": "runtime/streetGymFront0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetGymFront1": {
+      "file": "runtime/streetGymFront1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetMarketFloor": {
+      "file": "runtime/streetMarketFloor.webp",
+      "width": 384,
+      "height": 192
+    },
+    "streetMarketFront0": {
+      "file": "runtime/streetMarketFront0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetMarketFront1": {
+      "file": "runtime/streetMarketFront1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetOldtownFloor": {
+      "file": "runtime/streetOldtownFloor.webp",
+      "width": 384,
+      "height": 384
+    },
+    "streetOldtownFront0": {
+      "file": "runtime/streetOldtownFront0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetOldtownFront1": {
+      "file": "runtime/streetOldtownFront1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetWorkshopFloor": {
+      "file": "runtime/streetWorkshopFloor.webp",
+      "width": 384,
+      "height": 384
+    },
+    "streetWorkshopFront0": {
+      "file": "runtime/streetWorkshopFront0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetWorkshopFront1": {
+      "file": "runtime/streetWorkshopFront1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "districtCourier": {
+      "file": "runtime/districtCourier.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtPorter": {
+      "file": "runtime/districtPorter.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtMask": {
+      "file": "runtime/districtMask.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtCloak": {
+      "file": "runtime/districtCloak.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtTin": {
+      "file": "runtime/districtTin.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtSteam": {
+      "file": "runtime/districtSteam.webp",
+      "width": 384,
+      "height": 288
+    },
+    "introRing": {
+      "file": "runtime/introRing.webp",
+      "width": 560,
+      "height": 700
+    },
+    "introTraining": {
+      "file": "runtime/introTraining.webp",
+      "width": 560,
+      "height": 700
+    },
+    "introGang": {
+      "file": "runtime/introGang.webp",
+      "width": 640,
+      "height": 800
+    },
+    "introStreet": {
+      "file": "runtime/introStreet.webp",
+      "width": 640,
+      "height": 800
+    },
+    "streetDistrict5Floor": {
+      "file": "runtime/streetDistrict5Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict6Floor": {
+      "file": "runtime/streetDistrict6Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict7Floor": {
+      "file": "runtime/streetDistrict7Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict8Floor": {
+      "file": "runtime/streetDistrict8Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict9Floor": {
+      "file": "runtime/streetDistrict9Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict10Floor": {
+      "file": "runtime/streetDistrict10Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict11Floor": {
+      "file": "runtime/streetDistrict11Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict12Floor": {
+      "file": "runtime/streetDistrict12Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict13Floor": {
+      "file": "runtime/streetDistrict13Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict14Floor": {
+      "file": "runtime/streetDistrict14Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict15Floor": {
+      "file": "runtime/streetDistrict15Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict16Floor": {
+      "file": "runtime/streetDistrict16Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict17Floor": {
+      "file": "runtime/streetDistrict17Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict18Floor": {
+      "file": "runtime/streetDistrict18Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict19Floor": {
+      "file": "runtime/streetDistrict19Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict20Floor": {
+      "file": "runtime/streetDistrict20Floor.webp",
+      "width": 416,
+      "height": 416
+    },
+    "streetDistrict5Front0": {
+      "file": "runtime/streetDistrict5Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict6Front0": {
+      "file": "runtime/streetDistrict6Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict7Front0": {
+      "file": "runtime/streetDistrict7Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict8Front0": {
+      "file": "runtime/streetDistrict8Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict9Front0": {
+      "file": "runtime/streetDistrict9Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict10Front0": {
+      "file": "runtime/streetDistrict10Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict11Front0": {
+      "file": "runtime/streetDistrict11Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict12Front0": {
+      "file": "runtime/streetDistrict12Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict13Front0": {
+      "file": "runtime/streetDistrict13Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict14Front0": {
+      "file": "runtime/streetDistrict14Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict15Front0": {
+      "file": "runtime/streetDistrict15Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict16Front0": {
+      "file": "runtime/streetDistrict16Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict17Front0": {
+      "file": "runtime/streetDistrict17Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict18Front0": {
+      "file": "runtime/streetDistrict18Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict19Front0": {
+      "file": "runtime/streetDistrict19Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict20Front0": {
+      "file": "runtime/streetDistrict20Front0.webp",
+      "width": 192,
+      "height": 192
+    },
+    "districtRunner": {
+      "file": "runtime/districtRunner.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtPunk": {
+      "file": "runtime/districtPunk.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtDocker": {
+      "file": "runtime/districtDocker.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtHauler": {
+      "file": "runtime/districtHauler.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtRival": {
+      "file": "runtime/districtRival.webp",
+      "width": 384,
+      "height": 288
+    },
+    "districtFinalist": {
+      "file": "runtime/districtFinalist.webp",
+      "width": 384,
+      "height": 288
+    },
+    "streetDistrict5Front1": {
+      "file": "runtime/streetDistrict5Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict6Front1": {
+      "file": "runtime/streetDistrict6Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict7Front1": {
+      "file": "runtime/streetDistrict7Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict8Front1": {
+      "file": "runtime/streetDistrict8Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict9Front1": {
+      "file": "runtime/streetDistrict9Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict10Front1": {
+      "file": "runtime/streetDistrict10Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict11Front1": {
+      "file": "runtime/streetDistrict11Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict12Front1": {
+      "file": "runtime/streetDistrict12Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict13Front1": {
+      "file": "runtime/streetDistrict13Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict14Front1": {
+      "file": "runtime/streetDistrict14Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict15Front1": {
+      "file": "runtime/streetDistrict15Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict16Front1": {
+      "file": "runtime/streetDistrict16Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict17Front1": {
+      "file": "runtime/streetDistrict17Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict18Front1": {
+      "file": "runtime/streetDistrict18Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict19Front1": {
+      "file": "runtime/streetDistrict19Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "streetDistrict20Front1": {
+      "file": "runtime/streetDistrict20Front1.webp",
+      "width": 192,
+      "height": 192
+    },
+    "bossDistrict1": {
+      "file": "runtime/bossDistrict1.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict1": {
+      "file": "runtime/portraitDistrict1.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict2": {
+      "file": "runtime/bossDistrict2.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict2": {
+      "file": "runtime/portraitDistrict2.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict3": {
+      "file": "runtime/bossDistrict3.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict3": {
+      "file": "runtime/portraitDistrict3.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict4": {
+      "file": "runtime/bossDistrict4.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict4": {
+      "file": "runtime/portraitDistrict4.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict5": {
+      "file": "runtime/bossDistrict5.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict5": {
+      "file": "runtime/portraitDistrict5.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict6": {
+      "file": "runtime/bossDistrict6.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict6": {
+      "file": "runtime/portraitDistrict6.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict7": {
+      "file": "runtime/bossDistrict7.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict7": {
+      "file": "runtime/portraitDistrict7.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict8": {
+      "file": "runtime/bossDistrict8.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict8": {
+      "file": "runtime/portraitDistrict8.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict9": {
+      "file": "runtime/bossDistrict9.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict9": {
+      "file": "runtime/portraitDistrict9.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict10": {
+      "file": "runtime/bossDistrict10.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict10": {
+      "file": "runtime/portraitDistrict10.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict11": {
+      "file": "runtime/bossDistrict11.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict11": {
+      "file": "runtime/portraitDistrict11.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict12": {
+      "file": "runtime/bossDistrict12.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict12": {
+      "file": "runtime/portraitDistrict12.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict13": {
+      "file": "runtime/bossDistrict13.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict13": {
+      "file": "runtime/portraitDistrict13.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict14": {
+      "file": "runtime/bossDistrict14.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict14": {
+      "file": "runtime/portraitDistrict14.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict15": {
+      "file": "runtime/bossDistrict15.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict15": {
+      "file": "runtime/portraitDistrict15.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict16": {
+      "file": "runtime/bossDistrict16.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict16": {
+      "file": "runtime/portraitDistrict16.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict17": {
+      "file": "runtime/bossDistrict17.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict17": {
+      "file": "runtime/portraitDistrict17.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict18": {
+      "file": "runtime/bossDistrict18.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict18": {
+      "file": "runtime/portraitDistrict18.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict19": {
+      "file": "runtime/bossDistrict19.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict19": {
+      "file": "runtime/portraitDistrict19.webp",
+      "width": 160,
+      "height": 160
+    },
+    "bossDistrict20": {
+      "file": "runtime/bossDistrict20.webp",
+      "width": 384,
+      "height": 288
+    },
+    "portraitDistrict20": {
+      "file": "runtime/portraitDistrict20.webp",
+      "width": 160,
+      "height": 160
+    }
+  }
+}
